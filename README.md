@@ -5,9 +5,8 @@ Paper:
 {**Gorji, A., Sanati, N., Pouria, A.H., Mehrnia, S.S., Hacihaliloglu, I., Rahmim, A. and Salmanpour, M.R., 2026. Radiological and biological dictionary of radiomics features: addressing understandable AI issues in personalized breast cancer; dictionary version BM1. 0. Physics in Medicine & Biology, 71(2), p.025008.**}
 
 ## 📌 Overview
-This repository contains the code, feature dictionaries, and supplementary materials for the paper:
+This repository contains the code, feature dictionaries, and supplementary materials for the above paper:
 
-**"Radiological and Biological Dictionary of Radiomics Features: Addressing Understandable AI Issues in Personalized Breast Cancer; Dictionary Version BM1.0"**
 
 Breast cancer radiomics models often face challenges in clinical adoption due to their "black-box" nature. Our work introduces a **dual-dictionary framework** that translates quantitative radiomic features (RFs) into **clinically meaningful BI-RADS descriptors**, bridging the gap between AI-driven insights and radiologist intuition.
 
