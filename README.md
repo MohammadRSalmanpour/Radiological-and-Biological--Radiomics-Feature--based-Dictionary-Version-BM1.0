@@ -2,7 +2,7 @@
 **Addressing Understandable AI Issues in Personalized Breast Cancer**
 
 Paper:
-{**Gorji, A., Sanati, N., Pouria, A.H., Mehrnia, S.S., Hacihaliloglu, I., Rahmim, A. and Salmanpour, M.R., 2026, April. BM1. 0: a radiomics computational dictionary bridging AI research and clinical practice in breast cancer care. In Medical Imaging 2026: Clinical and Biomedical Imaging (Vol. 13929, pp. 580-589). SPIE.**}
+{**Gorji, A., Sanati, N., Pouria, A.H., Mehrnia, S.S., Hacihaliloglu, I., Rahmim, A. and Salmanpour, M.R., 2026. Radiological and biological dictionary of radiomics features: addressing understandable AI issues in personalized breast cancer; dictionary version BM1. 0. Physics in Medicine & Biology, 71(2), p.025008.**}
 
 ## 📌 Overview
 This repository contains the code, feature dictionaries, and supplementary materials for the paper:
